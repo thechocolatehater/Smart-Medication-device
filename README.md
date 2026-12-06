@@ -10,10 +10,10 @@ It is an offline assistive prototype built on an Arduino Nano. Tap a medicine co
 
 | Name | Role |
 | --- | --- |
-| Vigneshwar | Software Lead |
-| Vidwath | Hardware Lead |
+| Vigneshwar | Software and Hardware Lead|
+| Vidwath |  Documentation and Procurement Lead|
 | Kaushik | Audio and Test Lead |
-| Sharan | Documentation and Procurement Lead |
+
 
 ## Folder layout
 
